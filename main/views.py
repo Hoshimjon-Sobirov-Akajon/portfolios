@@ -29,10 +29,10 @@ def hope(request):
             oqilgan = False
         )
 
-        matn = f"""👾Sizga portfoliodan yangi xabar bor👩‍💻;
-                    yuboruvchi: {ism}
-                    email: {email}
-                    xabar: {xabar}"""
+        matn = f"""   👾Sizga portfoliodan yangi xabar bor👩‍💻;
+        yuboruvchi: {ism}
+        email: {email}
+        xabar: {xabar}"""
         a.send_telegram_message(text=matn)
 
 
