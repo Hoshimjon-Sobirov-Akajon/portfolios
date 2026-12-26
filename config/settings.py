@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-zu(0hzt5#6&3$a4&egod81*w!j58#metx_&q_n_c4(v6*b3l!*
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'portfolios-tiqq.onrender.com',
+    'localhost',
+    '127.0.0.1',
+]
 
 
 # Application definition
